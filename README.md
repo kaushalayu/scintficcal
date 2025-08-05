@@ -1,1 +1,1 @@
-# scintficcalu
+# scintficcaluclator
